@@ -1,0 +1,214 @@
+<svg width="1200" height="356" viewBox="0 0 1200 356" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="bentoTitle bentoDesc">
+  <title id="bentoTitle">Research &amp; Systems Architecture Bento Grid</title>
+  <desc id="bentoDesc">Four equal-height engineering domains: Robotics &amp; 3D Spatial Perception, Generative AI &amp; Autonomous Agents, Trustworthy Medical AI, and Biomedical GNNs &amp; Algorithms.</desc>
+
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#111827" />
+    </linearGradient>
+
+    <linearGradient id="topBarCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0.1" />
+    </linearGradient>
+
+    <linearGradient id="topBarIndigo" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.1" />
+    </linearGradient>
+  </defs>
+
+  <!-- ==================== CARD 1: ROBOTICS & 3D SPATIAL PERCEPTION ==================== -->
+  <g transform="translate(1, 1)">
+    <rect x="0" y="0" width="589" height="168" rx="14" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.2" />
+    <rect x="20" y="0" width="220" height="2" rx="1" fill="url(#topBarCyan)" />
+
+    <!-- Pulsing Live Telemetry Dot -->
+    <circle cx="561" cy="28" r="3.5" fill="#38bdf8">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.6s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Vector Reticle / LiDAR Icon -->
+    <g transform="translate(24, 22)">
+      <rect x="0" y="0" width="34" height="34" rx="9" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <circle cx="17" cy="17" r="9" stroke="#38bdf8" stroke-width="1.5" />
+      <circle cx="17" cy="17" r="3" fill="#38bdf8" />
+      <line x1="17" y1="4" x2="17" y2="9" stroke="#38bdf8" stroke-width="1.4" stroke-linecap="round" />
+      <line x1="17" y1="25" x2="17" y2="30" stroke="#38bdf8" stroke-width="1.4" stroke-linecap="round" />
+      <line x1="4" y1="17" x2="9" y2="17" stroke="#38bdf8" stroke-width="1.4" stroke-linecap="round" />
+      <line x1="25" y1="17" x2="30" y2="17" stroke="#38bdf8" stroke-width="1.4" stroke-linecap="round" />
+    </g>
+
+    <!-- Card Header -->
+    <text x="72" y="44" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" letter-spacing="0.4">
+      <tspan fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, Menlo, monospace">01 // </tspan>
+      <tspan fill="#f8fafc">ROBOTICS &amp; 3D SPATIAL PERCEPTION</tspan>
+    </text>
+
+    <!-- Body Copy -->
+    <text x="24" y="79" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5">
+      Real-time monocular 3D object detection, multi-object Re-ID tracking,
+    </text>
+    <text x="24" y="100" fill="#94a3b8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5">
+      Bird's-Eye-View spatial mapping, and embedded Linux / RPi control.
+    </text>
+
+    <!-- Bottom Tech Pills -->
+    <g transform="translate(24, 122)" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="11" font-weight="600">
+      <rect x="0" y="0" width="144" height="26" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <text x="72" y="17" text-anchor="middle" fill="#cbd5e1">Monocular 3D &amp; BEV</text>
+
+      <rect x="152" y="0" width="108" height="26" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <text x="206" y="17" text-anchor="middle" fill="#cbd5e1">ROS &amp; OpenCV</text>
+
+      <rect x="268" y="0" width="124" height="26" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <text x="330" y="17" text-anchor="middle" fill="#cbd5e1">Embedded Linux</text>
+
+      <rect x="400" y="0" width="104" height="26" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.55" />
+      <text x="452" y="17" text-anchor="middle" fill="#38bdf8">OMNI-SIGHT</text>
+    </g>
+  </g>
+
+  <!-- ==================== CARD 2: GENERATIVE AI & AUTONOMOUS AGENTS ==================== -->
+  <g transform="translate(610, 1)">
+    <rect x="0" y="0" width="589" height="168" rx="14" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.2" />
+    <rect x="20" y="0" width="220" height="2" rx="1" fill="url(#topBarIndigo)" />
+
+    <circle cx="561" cy="28" r="3.5" fill="#818cf8">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="2.6s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Vector Generative Spark & Nodes Icon -->
+    <g transform="translate(24, 22)">
+      <rect x="0" y="0" width="34" height="34" rx="9" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <path d="M 17 6 L 19.8 14.2 L 28 17 L 19.8 19.8 L 17 28 L 14.2 19.8 L 6 17 L 14.2 14.2 Z" fill="none" stroke="#818cf8" stroke-width="1.5" stroke-linejoin="round" />
+      <circle cx="17" cy="17" r="2.2" fill="#38bdf8" />
+    </g>
+
+    <!-- Card Header -->
+    <text x="72" y="44" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" letter-spacing="0.4">
+      <tspan fill="#818cf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, Menlo, monospace">02 // </tspan>
+      <tspan fill="#f8fafc">GENERATIVE AI &amp; AUTONOMOUS AGENTS</tspan>
+    </text>
+
+    <!-- Body Copy -->
+    <text x="24" y="79" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5">
+      Multimodal LLM workflows, generative deep learning architectures,
+    </text>
+    <text x="24" y="100" fill="#94a3b8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5">
+      multi-step agentic reasoning, and cost-aware continual decision AI.
+    </text>
+
+    <!-- Bottom Tech Pills -->
+    <g transform="translate(24, 122)" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="11" font-weight="600">
+      <rect x="0" y="0" width="136" height="26" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <text x="68" y="17" text-anchor="middle" fill="#cbd5e1">LLMs &amp; Multimodal</text>
+
+      <rect x="144" y="0" width="134" height="26" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <text x="211" y="17" text-anchor="middle" fill="#cbd5e1">Agentic Reasoning</text>
+
+      <rect x="286" y="0" width="134" height="26" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <text x="353" y="17" text-anchor="middle" fill="#cbd5e1">Generative Models</text>
+
+      <rect x="428" y="0" width="106" height="26" rx="6" fill="#0f172a" stroke="#818cf8" stroke-width="1" stroke-opacity="0.55" />
+      <text x="481" y="17" text-anchor="middle" fill="#a5b4fc">Decision AI</text>
+    </g>
+  </g>
+
+  <!-- ==================== CARD 3: TRUSTWORTHY MEDICAL AI ==================== -->
+  <g transform="translate(1, 187)">
+    <rect x="0" y="0" width="589" height="168" rx="14" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.2" />
+    <rect x="20" y="0" width="220" height="2" rx="1" fill="url(#topBarIndigo)" />
+
+    <circle cx="561" cy="28" r="3.5" fill="#818cf8">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="3.1s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Vector Shield / Medical Calibration Pulse Icon -->
+    <g transform="translate(24, 22)">
+      <rect x="0" y="0" width="34" height="34" rx="9" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <path d="M 17 6 L 26 10 V 17 C 26 22.5 22 26.8 17 28.5 C 12 26.8 8 22.5 8 17 V 10 Z" fill="none" stroke="#818cf8" stroke-width="1.5" stroke-linejoin="round" />
+      <path d="M 11.5 17.5 H 14.5 L 16 14 L 18 21 L 19.5 17.5 H 22.5" fill="none" stroke="#38bdf8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+    </g>
+
+    <!-- Card Header -->
+    <text x="72" y="44" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" letter-spacing="0.4">
+      <tspan fill="#818cf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, Menlo, monospace">03 // </tspan>
+      <tspan fill="#f8fafc">TRUSTWORTHY MEDICAL AI</tspan>
+    </text>
+
+    <!-- Body Copy -->
+    <text x="24" y="79" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5">
+      Sequential active clinical assessment, probability calibration, and
+    </text>
+    <text x="24" y="100" fill="#94a3b8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5">
+      split / Mondrian conformal prediction with rigorous uncertainty bounds.
+    </text>
+
+    <!-- Bottom Tech Pills -->
+    <g transform="translate(24, 122)" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="11" font-weight="600">
+      <rect x="0" y="0" width="152" height="26" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <text x="76" y="17" text-anchor="middle" fill="#cbd5e1">Conformal Prediction</text>
+
+      <rect x="160" y="0" width="122" height="26" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <text x="221" y="17" text-anchor="middle" fill="#cbd5e1">Uncertainty UQ</text>
+
+      <rect x="290" y="0" width="126" height="26" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <text x="353" y="17" text-anchor="middle" fill="#cbd5e1">Active Learning</text>
+
+      <rect x="424" y="0" width="110" height="26" rx="6" fill="#0f172a" stroke="#818cf8" stroke-width="1" stroke-opacity="0.55" />
+      <text x="479" y="17" text-anchor="middle" fill="#a5b4fc">DERMA-ACT V2</text>
+    </g>
+  </g>
+
+  <!-- ==================== CARD 4: BIOMEDICAL GNNs & ALGORITHMS ==================== -->
+  <g transform="translate(610, 187)">
+    <rect x="0" y="0" width="589" height="168" rx="14" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.2" />
+    <rect x="20" y="0" width="220" height="2" rx="1" fill="url(#topBarCyan)" />
+
+    <circle cx="561" cy="28" r="3.5" fill="#38bdf8">
+      <animate attributeName="opacity" values="1;0.3;1" dur="3.1s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Vector Knowledge Graph / GNN Icon -->
+    <g transform="translate(24, 22)">
+      <rect x="0" y="0" width="34" height="34" rx="9" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <line x1="17" y1="9" x2="9" y2="23" stroke="#38bdf8" stroke-width="1.3" stroke-opacity="0.7" />
+      <line x1="17" y1="9" x2="25" y2="23" stroke="#38bdf8" stroke-width="1.3" stroke-opacity="0.7" />
+      <line x1="9" y1="23" x2="25" y2="23" stroke="#818cf8" stroke-width="1.3" stroke-opacity="0.7" />
+      <circle cx="17" cy="9" r="3" fill="#38bdf8" />
+      <circle cx="9" cy="23" r="3" fill="#818cf8" />
+      <circle cx="25" cy="23" r="3" fill="#38bdf8" />
+    </g>
+
+    <!-- Card Header -->
+    <text x="72" y="44" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" letter-spacing="0.4">
+      <tspan fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, Menlo, monospace">04 // </tspan>
+      <tspan fill="#f8fafc">BIOMEDICAL GNNs &amp; ALGORITHMS</tspan>
+    </text>
+
+    <!-- Body Copy -->
+    <text x="24" y="79" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5">
+      Scalable oncology knowledge graphs, Graph Neural Network inference,
+    </text>
+    <text x="24" y="100" fill="#94a3b8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5">
+      and high-efficiency competitive algorithmic problem solving in C++ / Python.
+    </text>
+
+    <!-- Bottom Tech Pills -->
+    <g transform="translate(24, 122)" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="11" font-weight="600">
+      <rect x="0" y="0" width="136" height="26" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <text x="68" y="17" text-anchor="middle" fill="#cbd5e1">Knowledge Graphs</text>
+
+      <rect x="144" y="0" width="134" height="26" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <text x="211" y="17" text-anchor="middle" fill="#cbd5e1">Graph Neural Nets</text>
+
+      <rect x="286" y="0" width="128" height="26" rx="6" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
+      <text x="350" y="17" text-anchor="middle" fill="#cbd5e1">C++ / Python CP</text>
+
+      <rect x="422" y="0" width="114" height="26" rx="6" fill="#0f172a" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.55" />
+      <text x="479" y="17" text-anchor="middle" fill="#38bdf8">BioOncoGraph</text>
+    </g>
+  </g>
+</svg>

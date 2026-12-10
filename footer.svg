@@ -1,0 +1,51 @@
+<svg width="1200" height="88" viewBox="0 0 1200 88" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="footerTitle">
+  <title id="footerTitle">Lê Đức Sơn (@notemc) — Profile Footer</title>
+
+  <defs>
+    <linearGradient id="footerBg" x1="0" y1="0" x2="1200" y2="88" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b101b" />
+      <stop offset="50%" stop-color="#0d1117" />
+      <stop offset="100%" stop-color="#0b101b" />
+    </linearGradient>
+
+    <linearGradient id="footerSweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.95" />
+      <stop offset="80%" stop-color="#818cf8" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0" />
+    </linearGradient>
+
+    <clipPath id="footerClip">
+      <rect x="1" y="1" width="1198" height="86" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#footerClip)">
+    <rect x="1" y="1" width="1198" height="86" rx="14" fill="url(#footerBg)" />
+
+    <!-- Animated Top Border Light Wave -->
+    <rect x="-240" y="1" width="240" height="2" fill="url(#footerSweep)">
+      <animate attributeName="x" from="-240" to="1200" dur="6.5s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="86" rx="14" stroke="#1e293b" stroke-width="1.2" />
+
+  <!-- Corner Ticks Matching Hero HUD -->
+  <g stroke-width="1.8" stroke-linecap="round" opacity="0.85">
+    <path d="M 16 30 L 16 16 L 30 16" stroke="#38bdf8" />
+    <path d="M 1170 16 L 1184 16 L 1184 30" stroke="#818cf8" />
+    <path d="M 16 58 L 16 72 L 30 72" stroke="#818cf8" />
+    <path d="M 1170 72 L 1184 72 L 1184 58" stroke="#38bdf8" />
+  </g>
+
+  <!-- Centered Sign-off -->
+  <text x="600" y="40" text-anchor="middle" fill="#e2e8f0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.2">
+    LÊ ĐỨC SƠN (@notemc)  •  ROBOTICS  ×  GENERATIVE AI  ×  MEDICAL AI
+  </text>
+
+  <text x="600" y="63" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="11.5" letter-spacing="0.6">
+    <tspan fill="#38bdf8">sonldqe220036@fpt.edu.vn</tspan>
+    <tspan fill="#64748b">  //  FPT UNIVERSITY QUY NHON (K22)</tspan>
+  </text>
+</svg>

@@ -1,14 +1,36 @@
 <svg width="460" height="165" viewBox="0 0 460 165" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="pipeTitle pipeDesc">
   <title id="pipeTitle">Research-to-Edge Execution Pipeline</title>
-  <desc id="pipeDesc">Three-stage telemetry workflow: Modeling, Verification, and Edge Deployment.</desc>
+  <desc id="pipeDesc">Animated three-stage prism telemetry workflow covering Machine Learning, Generative AI, Skin AI verification, and Robotics Edge deployment.</desc>
+
+  <style>
+    .stage-1 { transform-box: fill-box; transform-origin: center; animation: stagePop 0.65s cubic-bezier(0.22, 1.35, 0.36, 1) 0.16s both; }
+    .stage-2 { transform-box: fill-box; transform-origin: center; animation: stagePop 0.65s cubic-bezier(0.22, 1.35, 0.36, 1) 0.32s both; }
+    .stage-3 { transform-box: fill-box; transform-origin: center; animation: stagePop 0.65s cubic-bezier(0.22, 1.35, 0.36, 1) 0.48s both; }
+    @keyframes stagePop {
+      0% { opacity: 0; transform: translateY(16px) scale(0.86); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+  </style>
 
   <defs>
     <linearGradient id="pipeFrame" x1="0" y1="0" x2="460" y2="165" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0d1117" />
-      <stop offset="100%" stop-color="#111827" />
+      <stop offset="0%" stop-color="#0b101b" />
+      <stop offset="100%" stop-color="#13162b" />
     </linearGradient>
+
+    <linearGradient id="pipeTitleGrad" x1="24" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fb923c" />
+      <stop offset="45%" stop-color="#e879f9" />
+      <stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+
+    <linearGradient id="stage1Bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fb923c" />
+      <stop offset="100%" stop-color="#e879f9" />
+    </linearGradient>
+
     <filter id="dotGlow" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="2" result="blur" />
+      <feGaussianBlur stdDeviation="2.2" result="blur" />
       <feMerge>
         <feMergeNode in="blur" />
         <feMergeNode in="SourceGraphic" />
@@ -17,79 +39,85 @@
   </defs>
 
   <!-- Outer Card Matching Top-Langs Style -->
-  <rect x="0.5" y="0.5" width="459" height="164" rx="12" fill="url(#pipeFrame)" stroke="#1e293b" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="459" height="164" rx="12" fill="url(#pipeFrame)" stroke="#312e81" stroke-width="1.2" />
 
-  <!-- Card Title -->
-  <text x="24" y="34" fill="#38bdf8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">
+  <!-- Prism Title -->
+  <text x="24" y="34" fill="url(#pipeTitleGrad)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="800">
     Research-to-Edge Execution Pipeline
   </text>
-  <circle cx="432" cy="29" r="3.5" fill="#38bdf8">
-    <animate attributeName="opacity" values="1;0.25;1" dur="2.4s" repeatCount="indefinite" />
+  <circle cx="432" cy="29" r="3.8" fill="#34d399" filter="url(#dotGlow)">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" repeatCount="indefinite" />
   </circle>
 
   <!-- Connector Lines Behind Stages -->
-  <line x1="146" y1="88" x2="168" y2="88" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.45" />
-  <line x1="292" y1="88" x2="314" y2="88" stroke="#818cf8" stroke-width="1.5" stroke-opacity="0.45" />
-  <path d="M 162 84 L 167 88 L 162 92" fill="none" stroke="#38bdf8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
-  <path d="M 308 84 L 313 88 L 308 92" fill="none" stroke="#818cf8" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+  <line x1="146" y1="88" x2="168" y2="88" stroke="#e879f9" stroke-width="1.6" stroke-opacity="0.55" />
+  <line x1="292" y1="88" x2="314" y2="88" stroke="#34d399" stroke-width="1.6" stroke-opacity="0.55" />
+  <path d="M 162 84 L 167 88 L 162 92" fill="none" stroke="#e879f9" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 308 84 L 313 88 L 308 92" fill="none" stroke="#34d399" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
 
-  <!-- Stage 1: MODELING -->
+  <!-- Stage 1: ML & GEN-AI (Amber / Magenta) -->
   <g transform="translate(22, 54)">
-    <rect x="0" y="0" width="124" height="68" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1.1" />
-    <rect x="12" y="0" width="100" height="2" rx="1" fill="#38bdf8" opacity="0.8" />
-    <text x="12" y="21" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="10.5" font-weight="700">
-      01. MODELING
-    </text>
-    <text x="12" y="41" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">
-      GenAI • GNN
-    </text>
-    <text x="12" y="57" fill="#94a3b8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11">
-      PyTorch Core
-    </text>
+    <g class="stage-1">
+      <rect x="0" y="0" width="124" height="68" rx="8" fill="#141326" stroke="#fb923c" stroke-width="1" stroke-opacity="0.55" />
+      <rect x="12" y="0" width="100" height="2.2" rx="1" fill="url(#stage1Bar)" />
+      <text x="12" y="21" fill="#fb923c" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="10.2" font-weight="700">
+        01. ML &amp; GEN-AI
+      </text>
+      <text x="12" y="41" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="600">
+        PyTorch • LLM
+      </text>
+      <text x="12" y="57" fill="#c4b5fd" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11">
+        Sklearn • GNN
+      </text>
+    </g>
   </g>
 
-  <!-- Stage 2: VERIFY -->
+  <!-- Stage 2: SKIN & 3D UQ (Emerald) -->
   <g transform="translate(168, 54)">
-    <rect x="0" y="0" width="124" height="68" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1.1" />
-    <rect x="12" y="0" width="100" height="2" rx="1" fill="#818cf8" opacity="0.8" />
-    <text x="12" y="21" fill="#a5b4fc" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="10.5" font-weight="700">
-      02. VERIFY
-    </text>
-    <text x="12" y="41" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">
-      Conformal UQ
-    </text>
-    <text x="12" y="57" fill="#94a3b8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11">
-      3D BEV Eval
-    </text>
+    <g class="stage-2">
+      <rect x="0" y="0" width="124" height="68" rx="8" fill="#0d1d22" stroke="#34d399" stroke-width="1" stroke-opacity="0.55" />
+      <rect x="12" y="0" width="100" height="2.2" rx="1" fill="#34d399" />
+      <text x="12" y="21" fill="#34d399" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="10.2" font-weight="700">
+        02. SKIN &amp; UQ
+      </text>
+      <text x="12" y="41" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="600">
+        Conformal AI
+      </text>
+      <text x="12" y="57" fill="#6ee7b7" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11">
+        Dermoscopy Eval
+      </text>
+    </g>
   </g>
 
-  <!-- Stage 3: DEPLOY -->
+  <!-- Stage 3: ROBOTICS EDGE (Cyan) -->
   <g transform="translate(314, 54)">
-    <rect x="0" y="0" width="124" height="68" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1.1" />
-    <rect x="12" y="0" width="100" height="2" rx="1" fill="#38bdf8" opacity="0.8" />
-    <text x="12" y="21" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="10.5" font-weight="700">
-      03. DEPLOY
-    </text>
-    <text x="12" y="41" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">
-      Docker • ROS
-    </text>
-    <text x="12" y="57" fill="#94a3b8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11">
-      Linux &amp; Edge
-    </text>
+    <g class="stage-3">
+      <rect x="0" y="0" width="124" height="68" rx="8" fill="#0d1a2a" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.55" />
+      <rect x="12" y="0" width="100" height="2.2" rx="1" fill="#38bdf8" />
+      <text x="12" y="21" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="10.2" font-weight="700">
+        03. ROBOTICS
+      </text>
+      <text x="12" y="41" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="12.2" font-weight="600">
+        3D-BEV • ROS
+      </text>
+      <text x="12" y="57" fill="#7dd3fc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="11">
+        Docker &amp; Edge
+      </text>
+    </g>
   </g>
 
-  <!-- Animated Glowing Data Pulses Along Connectors -->
-  <circle cx="146" cy="88" r="2.8" fill="#38bdf8" filter="url(#dotGlow)">
-    <animate attributeName="cx" values="146;166;146" dur="2.2s" repeatCount="indefinite" />
-    <animate attributeName="opacity" values="0.2;1;0.2" dur="2.2s" repeatCount="indefinite" />
+  <!-- Animated Glowing Plasma Pulses Along Connectors -->
+  <circle cx="146" cy="88" r="3" fill="#e879f9" filter="url(#dotGlow)">
+    <animate attributeName="cx" values="146;166;146" dur="2s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="2s" repeatCount="indefinite" />
   </circle>
-  <circle cx="292" cy="88" r="2.8" fill="#818cf8" filter="url(#dotGlow)">
-    <animate attributeName="cx" values="292;312;292" dur="2.2s" begin="1.1s" repeatCount="indefinite" />
-    <animate attributeName="opacity" values="0.2;1;0.2" dur="2.2s" begin="1.1s" repeatCount="indefinite" />
+  <circle cx="292" cy="88" r="3" fill="#34d399" filter="url(#dotGlow)">
+    <animate attributeName="cx" values="292;312;292" dur="2s" begin="1s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.2;1;0.2" dur="2s" begin="1s" repeatCount="indefinite" />
   </circle>
 
   <!-- Bottom Telemetry Line -->
-  <text x="24" y="145" fill="#64748b" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="10.5" letter-spacing="0.4">
-    LAB: FPTU QUY NHON K22  •  FOCUS: SIM-TO-REAL &amp; CALIBRATED AI
+  <text x="24" y="145" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="10.2" letter-spacing="0.4">
+    FPTU QUY NHON K22  •  <tspan fill="#fb923c">ML</tspan> • <tspan fill="#e879f9">GEN-AI</tspan> • <tspan fill="#38bdf8">ROBOTICS</tspan> • <tspan fill="#34d399">SKIN AI</tspan>
   </text>
 </svg>

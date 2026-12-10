@@ -1,51 +1,69 @@
-<svg width="1200" height="88" viewBox="0 0 1200 88" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="footerTitle">
+<svg width="1200" height="92" viewBox="0 0 1200 92" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="footerTitle">
   <title id="footerTitle">Lê Đức Sơn (@notemc) — Profile Footer</title>
 
+  <style>
+    .footer-reveal { transform-box: fill-box; transform-origin: center; animation: footerPop 0.7s cubic-bezier(0.22, 1.25, 0.36, 1) 0.15s both; }
+    @keyframes footerPop {
+      0% { opacity: 0; transform: translateY(14px) scale(0.96); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+  </style>
+
   <defs>
-    <linearGradient id="footerBg" x1="0" y1="0" x2="1200" y2="88" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0b101b" />
-      <stop offset="50%" stop-color="#0d1117" />
-      <stop offset="100%" stop-color="#0b101b" />
+    <linearGradient id="footerBg" x1="0" y1="0" x2="1200" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="50%" stop-color="#0e1222" />
+      <stop offset="100%" stop-color="#11122a" />
     </linearGradient>
 
-    <linearGradient id="footerSweep" x1="0" y1="0" x2="1" y2="0">
+    <linearGradient id="footerBorder" x1="0" y1="0" x2="1200" y2="92" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.65" />
+      <stop offset="35%" stop-color="#a855f7" stop-opacity="0.65" />
+      <stop offset="70%" stop-color="#fb923c" stop-opacity="0.65" />
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.65" />
+    </linearGradient>
+
+    <linearGradient id="footerAurora" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
-      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.95" />
-      <stop offset="80%" stop-color="#818cf8" stop-opacity="0.8" />
-      <stop offset="100%" stop-color="#818cf8" stop-opacity="0" />
+      <stop offset="25%" stop-color="#38bdf8" stop-opacity="1" />
+      <stop offset="50%" stop-color="#e879f9" stop-opacity="1" />
+      <stop offset="75%" stop-color="#fb923c" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0" />
     </linearGradient>
 
     <clipPath id="footerClip">
-      <rect x="1" y="1" width="1198" height="86" rx="14" />
+      <rect x="1" y="1" width="1198" height="90" rx="14" />
     </clipPath>
   </defs>
 
-  <g clip-path="url(#footerClip)">
-    <rect x="1" y="1" width="1198" height="86" rx="14" fill="url(#footerBg)" />
+  <g class="footer-reveal">
+    <g clip-path="url(#footerClip)">
+      <rect x="1" y="1" width="1198" height="90" rx="14" fill="url(#footerBg)" />
 
-    <!-- Animated Top Border Light Wave -->
-    <rect x="-240" y="1" width="240" height="2" fill="url(#footerSweep)">
-      <animate attributeName="x" from="-240" to="1200" dur="6.5s" repeatCount="indefinite" />
-    </rect>
+      <!-- Animated Aurora Light Wave Along Top Border -->
+      <rect x="-320" y="1" width="320" height="2.8" fill="url(#footerAurora)">
+        <animate attributeName="x" from="-320" to="1200" dur="5.2s" repeatCount="indefinite" />
+      </rect>
+    </g>
+
+    <rect x="1" y="1" width="1198" height="90" rx="14" stroke="url(#footerBorder)" stroke-width="1.3" />
+
+    <!-- 4 Prism Corner Ticks Matching Hero HUD -->
+    <g stroke-width="2" stroke-linecap="round" opacity="0.9">
+      <path d="M 16 32 L 16 16 L 32 16" stroke="#38bdf8" />
+      <path d="M 1168 16 L 1184 16 L 1184 32" stroke="#e879f9" />
+      <path d="M 16 60 L 16 76 L 32 76" stroke="#fb923c" />
+      <path d="M 1168 76 L 1184 76 L 1184 60" stroke="#34d399" />
+    </g>
+
+    <!-- Centered Prism Sign-Off -->
+    <text x="600" y="41" text-anchor="middle" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="1">
+      LÊ ĐỨC SƠN (@notemc)  •  <tspan fill="#fb923c">MACHINE LEARNING</tspan>  ×  <tspan fill="#e879f9">GENERATIVE AI</tspan>  ×  <tspan fill="#38bdf8">ROBOTICS</tspan>  ×  <tspan fill="#34d399">SKIN AI</tspan>
+    </text>
+
+    <text x="600" y="66" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="11.5" letter-spacing="0.6">
+      <tspan fill="#38bdf8">sonldqe220036@fpt.edu.vn</tspan>
+      <tspan fill="#94a3b8">  //  FPT UNIVERSITY QUY NHON (K22)</tspan>
+    </text>
   </g>
-
-  <rect x="1" y="1" width="1198" height="86" rx="14" stroke="#1e293b" stroke-width="1.2" />
-
-  <!-- Corner Ticks Matching Hero HUD -->
-  <g stroke-width="1.8" stroke-linecap="round" opacity="0.85">
-    <path d="M 16 30 L 16 16 L 30 16" stroke="#38bdf8" />
-    <path d="M 1170 16 L 1184 16 L 1184 30" stroke="#818cf8" />
-    <path d="M 16 58 L 16 72 L 30 72" stroke="#818cf8" />
-    <path d="M 1170 72 L 1184 72 L 1184 58" stroke="#38bdf8" />
-  </g>
-
-  <!-- Centered Sign-off -->
-  <text x="600" y="40" text-anchor="middle" fill="#e2e8f0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.2">
-    LÊ ĐỨC SƠN (@notemc)  •  ROBOTICS  ×  GENERATIVE AI  ×  MEDICAL AI
-  </text>
-
-  <text x="600" y="63" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="11.5" letter-spacing="0.6">
-    <tspan fill="#38bdf8">sonldqe220036@fpt.edu.vn</tspan>
-    <tspan fill="#64748b">  //  FPT UNIVERSITY QUY NHON (K22)</tspan>
-  </text>
 </svg>

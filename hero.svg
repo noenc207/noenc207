@@ -1,70 +1,199 @@
-<svg width="1200" height="380" viewBox="0 0 1200 380" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="heroTitle heroDesc">
-  <title id="heroTitle">Lê Đức Sơn (@notemc) — Robotics, Generative AI &amp; Trustworthy Medical AI</title>
-  <desc id="heroDesc">Animated Sci-Fi Research HUD Banner for Lê Đức Sơn (notemc), K22 FPT University Quy Nhon.</desc>
+<svg width="1200" height="390" viewBox="0 0 1200 390" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Lê Đức Sơn (@notemc) — Machine Learning, Generative AI, Robotics &amp; Skin AI</title>
+  <desc id="heroDesc">Animated Cyber-Aurora Holographic HUD Banner with bloom entrance effects for Lê Đức Sơn (notemc), K22 FPT University Quy Nhon.</desc>
+
+  <style>
+    .draw-frame {
+      stroke-dasharray: 3200;
+      stroke-dashoffset: 3200;
+      animation: drawFrame 1.05s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .bracket-tl { animation: snapTL 0.65s cubic-bezier(0.22, 1.35, 0.36, 1) 0.12s both; }
+    .bracket-tr { animation: snapTR 0.65s cubic-bezier(0.22, 1.35, 0.36, 1) 0.16s both; }
+    .bracket-bl { animation: snapBL 0.65s cubic-bezier(0.22, 1.35, 0.36, 1) 0.20s both; }
+    .bracket-br { animation: snapBR 0.65s cubic-bezier(0.22, 1.35, 0.36, 1) 0.24s both; }
+
+    .pop-status   { transform-box: fill-box; transform-origin: left center; animation: popDown 0.65s cubic-bezier(0.22, 1.3, 0.36, 1) 0.18s both; }
+    .pop-name     { transform-box: fill-box; transform-origin: left center; animation: popBurst 0.72s cubic-bezier(0.22, 1.32, 0.36, 1) 0.30s both; }
+    .pop-handle   { transform-box: fill-box; transform-origin: center; animation: popSpring 0.65s cubic-bezier(0.22, 1.38, 0.36, 1) 0.44s both; }
+    .pop-headline { transform-box: fill-box; transform-origin: left center; animation: slideIn 0.68s cubic-bezier(0.22, 1.2, 0.36, 1) 0.52s both; }
+    .pop-bio      { transform-box: fill-box; transform-origin: left center; animation: slideIn 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.64s both; }
+    .pop-cap-1    { transform-box: fill-box; transform-origin: center; animation: popUp 0.62s cubic-bezier(0.22, 1.35, 0.36, 1) 0.76s both; }
+    .pop-cap-2    { transform-box: fill-box; transform-origin: center; animation: popUp 0.62s cubic-bezier(0.22, 1.35, 0.36, 1) 0.88s both; }
+    .pop-cap-3    { transform-box: fill-box; transform-origin: center; animation: popUp 0.62s cubic-bezier(0.22, 1.35, 0.36, 1) 1.00s both; }
+    .pop-ruler    { animation: fadeIn 0.7s ease-out 1.12s both; }
+
+    .core-bloom {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: coreBloom 1.0s cubic-bezier(0.22, 1.3, 0.36, 1) 0.22s both;
+    }
+    .burst-rays {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: burstRays 1.1s cubic-bezier(0.16, 1, 0.3, 1) 0.08s both;
+    }
+    .tag-tl { transform-box: fill-box; transform-origin: center; animation: popTagTL 0.65s cubic-bezier(0.22, 1.35, 0.36, 1) 0.72s both; }
+    .tag-tr { transform-box: fill-box; transform-origin: center; animation: popTagTR 0.65s cubic-bezier(0.22, 1.35, 0.36, 1) 0.82s both; }
+    .tag-bl { transform-box: fill-box; transform-origin: center; animation: popTagBL 0.65s cubic-bezier(0.22, 1.35, 0.36, 1) 0.92s both; }
+    .tag-br { transform-box: fill-box; transform-origin: center; animation: popTagBR 0.65s cubic-bezier(0.22, 1.35, 0.36, 1) 1.02s both; }
+
+    @keyframes drawFrame {
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes snapTL {
+      0% { opacity: 0; transform: translate(26px, 26px); }
+      100% { opacity: 0.95; transform: translate(0, 0); }
+    }
+    @keyframes snapTR {
+      0% { opacity: 0; transform: translate(-26px, 26px); }
+      100% { opacity: 0.95; transform: translate(0, 0); }
+    }
+    @keyframes snapBL {
+      0% { opacity: 0; transform: translate(26px, -26px); }
+      100% { opacity: 0.95; transform: translate(0, 0); }
+    }
+    @keyframes snapBR {
+      0% { opacity: 0; transform: translate(-26px, -26px); }
+      100% { opacity: 0.95; transform: translate(0, 0); }
+    }
+    @keyframes popDown {
+      0% { opacity: 0; transform: translateY(-16px) scale(0.92); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @keyframes popBurst {
+      0% { opacity: 0; transform: translateY(22px) scale(0.84); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @keyframes popSpring {
+      0% { opacity: 0; transform: scale(0.45) rotate(-6deg); }
+      100% { opacity: 1; transform: scale(1) rotate(0deg); }
+    }
+    @keyframes slideIn {
+      0% { opacity: 0; transform: translateX(-24px); }
+      100% { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes popUp {
+      0% { opacity: 0; transform: translateY(20px) scale(0.86); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @keyframes fadeIn {
+      0% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+    @keyframes coreBloom {
+      0% { opacity: 0; transform: scale(0.16) rotate(-50deg); }
+      100% { opacity: 1; transform: scale(1) rotate(0deg); }
+    }
+    @keyframes burstRays {
+      0% { opacity: 0; transform: scale(0.2); }
+      35% { opacity: 0.9; }
+      100% { opacity: 0; transform: scale(1.65); }
+    }
+    @keyframes popTagTL {
+      0% { opacity: 0; transform: translate(28px, 22px) scale(0.7); }
+      100% { opacity: 1; transform: translate(0, 0) scale(1); }
+    }
+    @keyframes popTagTR {
+      0% { opacity: 0; transform: translate(-28px, 22px) scale(0.7); }
+      100% { opacity: 1; transform: translate(0, 0) scale(1); }
+    }
+    @keyframes popTagBL {
+      0% { opacity: 0; transform: translate(28px, -22px) scale(0.7); }
+      100% { opacity: 1; transform: translate(0, 0) scale(1); }
+    }
+    @keyframes popTagBR {
+      0% { opacity: 0; transform: translate(-28px, -22px) scale(0.7); }
+      100% { opacity: 1; transform: translate(0, 0) scale(1); }
+    }
+  </style>
 
   <defs>
-    <!-- Base Obsidian Surface -->
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="380" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0b101b" />
-      <stop offset="55%" stop-color="#0d1117" />
-      <stop offset="100%" stop-color="#0f172a" />
+    <!-- Deep Cyber-Obsidian Surface -->
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090d16" />
+      <stop offset="50%" stop-color="#0d1120" />
+      <stop offset="100%" stop-color="#11122a" />
     </linearGradient>
 
-    <!-- Frame Border Gradient -->
-    <linearGradient id="frameGrad" x1="0" y1="0" x2="1200" y2="380" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.7" />
-      <stop offset="35%" stop-color="#1e293b" stop-opacity="0.9" />
-      <stop offset="70%" stop-color="#1e293b" stop-opacity="0.9" />
-      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.75" />
-    </linearGradient>
-
-    <!-- Headline Accent Gradient -->
-    <linearGradient id="accentTextGrad" x1="56" y1="0" x2="620" y2="0" gradientUnits="userSpaceOnUse">
+    <!-- Prism Frame Gradient -->
+    <linearGradient id="prismFrame" x1="0" y1="0" x2="1200" y2="390" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#38bdf8" />
-      <stop offset="55%" stop-color="#7dd3fc" />
-      <stop offset="100%" stop-color="#a5b4fc" />
+      <stop offset="28%" stop-color="#a855f7" />
+      <stop offset="54%" stop-color="#ec4899" />
+      <stop offset="78%" stop-color="#fb923c" />
+      <stop offset="100%" stop-color="#34d399" />
     </linearGradient>
 
-    <!-- Top Laser Scan Gradient -->
-    <linearGradient id="scanGrad" x1="0" y1="0" x2="1" y2="0">
+    <!-- Metallic Aurora Hero Name Gradient -->
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="48%" stop-color="#e0f2fe" />
+      <stop offset="78%" stop-color="#f5d0fe" />
+      <stop offset="100%" stop-color="#ffedd5" />
+    </linearGradient>
+
+    <!-- 4-Domain Rainbow Prism Headline Gradient -->
+    <linearGradient id="headlinePrism" x1="0" y1="0" x2="640" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fb923c" />
+      <stop offset="34%" stop-color="#e879f9" />
+      <stop offset="68%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+
+    <!-- Handle Pill Border Gradient -->
+    <linearGradient id="handleBorder" x1="0" y1="0" x2="116" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#e879f9" />
+    </linearGradient>
+
+    <!-- Aurora Laser Sweep -->
+    <linearGradient id="auroraSweep" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
-      <stop offset="50%" stop-color="#38bdf8" stop-opacity="1" />
-      <stop offset="85%" stop-color="#818cf8" stop-opacity="0.85" />
-      <stop offset="100%" stop-color="#818cf8" stop-opacity="0" />
+      <stop offset="25%" stop-color="#38bdf8" stop-opacity="1" />
+      <stop offset="52%" stop-color="#e879f9" stop-opacity="1" />
+      <stop offset="78%" stop-color="#fb923c" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0" />
     </linearGradient>
 
-    <!-- Ambient Radial Glows -->
-    <radialGradient id="cyanGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(965 190) rotate(90) scale(230 280)">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22" />
-      <stop offset="55%" stop-color="#0ea5e9" stop-opacity="0.06" />
-      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    <!-- Vibrant Ambient Nebulas -->
+    <radialGradient id="nebulaCyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(965 195) rotate(90) scale(235 285)">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28" />
+      <stop offset="48%" stop-color="#a855f7" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#090d16" stop-opacity="0" />
     </radialGradient>
 
-    <radialGradient id="indigoGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 320) rotate(90) scale(200 320)">
-      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.16" />
-      <stop offset="60%" stop-color="#818cf8" stop-opacity="0.04" />
-      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    <radialGradient id="nebulaWarm" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(150 325) rotate(90) scale(210 340)">
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.18" />
+      <stop offset="45%" stop-color="#fb923c" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#090d16" stop-opacity="0" />
     </radialGradient>
 
-    <!-- LiDAR Radar Sweep Wedge Gradient -->
-    <linearGradient id="radarGrad" x1="965" y1="190" x2="1080" y2="95" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.34" />
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.02" />
+    <radialGradient id="nebulaMint" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(560 40) rotate(90) scale(130 240)">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#090d16" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Vivid Radar Sweep Gradient -->
+    <linearGradient id="radarPrism" x1="965" y1="195" x2="1085" y2="95" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e879f9" stop-opacity="0.38" />
+      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.02" />
     </linearGradient>
 
     <!-- 32px Coordinate Grid -->
     <pattern id="gridPattern" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.8" opacity="0.45" />
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.8" opacity="0.5" />
     </pattern>
 
     <!-- Card Clip Path -->
     <clipPath id="heroClip">
-      <rect x="1" y="1" width="1198" height="378" rx="18" />
+      <rect x="1.5" y="1.5" width="1197" height="387" rx="18" />
     </clipPath>
 
-    <!-- Soft Glow Filter -->
-    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="3.5" result="blur" />
+    <!-- Neon Glow Filter -->
+    <filter id="neonGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
       <feMerge>
         <feMergeNode in="blur" />
         <feMergeNode in="SourceGraphic" />
@@ -72,186 +201,259 @@
     </filter>
   </defs>
 
-  <!-- Clipped Canvas -->
+  <!-- Clipped Canvas Surface -->
   <g clip-path="url(#heroClip)">
-    <rect x="1" y="1" width="1198" height="378" rx="18" fill="url(#bgGrad)" />
-    <rect x="1" y="1" width="1198" height="378" fill="url(#gridPattern)" />
+    <rect x="1.5" y="1.5" width="1197" height="387" rx="18" fill="url(#bgGrad)" />
+    <rect x="1.5" y="1.5" width="1197" height="387" fill="url(#gridPattern)" />
 
-    <!-- Breathing Ambient Glows -->
-    <rect x="1" y="1" width="1198" height="378" fill="url(#cyanGlow)">
-      <animate attributeName="opacity" values="0.75;1;0.75" dur="7s" repeatCount="indefinite" />
+    <!-- Multi-Color Breathing Ambient Nebulas -->
+    <rect x="1.5" y="1.5" width="1197" height="387" fill="url(#nebulaCyan)">
+      <animate attributeName="opacity" values="0.72;1;0.72" dur="6s" repeatCount="indefinite" />
     </rect>
-    <rect x="1" y="1" width="1198" height="378" fill="url(#indigoGlow)">
-      <animate attributeName="opacity" values="0.65;0.95;0.65" dur="9s" repeatCount="indefinite" />
+    <rect x="1.5" y="1.5" width="1197" height="387" fill="url(#nebulaWarm)">
+      <animate attributeName="opacity" values="0.65;1;0.65" dur="7.5s" repeatCount="indefinite" />
+    </rect>
+    <rect x="1.5" y="1.5" width="1197" height="387" fill="url(#nebulaMint)">
+      <animate attributeName="opacity" values="0.55;0.95;0.55" dur="8.5s" repeatCount="indefinite" />
     </rect>
 
-    <!-- Subtle Vertical Divider Telemetry Hairline -->
-    <line x1="748" y1="34" x2="748" y2="346" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 6" opacity="0.65" />
+    <!-- Subtle Vertical Telemetry Divider -->
+    <line x1="756" y1="30" x2="756" y2="360" stroke="#312e81" stroke-width="1" stroke-dasharray="4 6" opacity="0.7" />
 
-    <!-- Top Animated Laser Scan Line -->
-    <rect x="-260" y="1" width="260" height="2.5" fill="url(#scanGrad)">
-      <animate attributeName="x" from="-260" to="1200" dur="5.5s" repeatCount="indefinite" />
+    <!-- Continuous Top & Bottom Aurora Laser Beams -->
+    <rect x="-320" y="1.5" width="320" height="3" fill="url(#auroraSweep)">
+      <animate attributeName="x" from="-320" to="1200" dur="4.6s" repeatCount="indefinite" />
     </rect>
+    <rect x="1200" y="385.5" width="320" height="3" fill="url(#auroraSweep)">
+      <animate attributeName="x" from="1200" to="-320" dur="5.8s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Initial + Repeating Holographic Shockwave Rings ("Bung Ra") -->
+    <circle cx="965" cy="195" r="14" stroke="#38bdf8" stroke-width="3" fill="none" opacity="0">
+      <animate attributeName="r" values="14;255" dur="1.4s" begin="0.05s;6.2s;12.4s" fill="freeze" />
+      <animate attributeName="opacity" values="0.95;0" dur="1.4s" begin="0.05s;6.2s;12.4s" fill="freeze" />
+    </circle>
+    <circle cx="965" cy="195" r="14" stroke="#e879f9" stroke-width="2" fill="none" opacity="0">
+      <animate attributeName="r" values="14;215" dur="1.5s" begin="0.22s;6.4s;12.6s" fill="freeze" />
+      <animate attributeName="opacity" values="0.85;0" dur="1.5s" begin="0.22s;6.4s;12.6s" fill="freeze" />
+    </circle>
   </g>
 
-  <!-- Main Outer Frame -->
-  <rect x="1" y="1" width="1198" height="378" rx="18" stroke="url(#frameGrad)" stroke-width="1.5" />
+  <!-- Subtle Static Base Frame + Animated Drawing Prism Perimeter -->
+  <rect x="1.5" y="1.5" width="1197" height="387" rx="18" stroke="#1e293b" stroke-width="1.2" />
+  <rect class="draw-frame" x="1.5" y="1.5" width="1197" height="387" rx="18" stroke="url(#prismFrame)" stroke-width="1.8" stroke-opacity="0.85" />
 
-  <!-- HUD Corner Brackets -->
-  <g stroke="#38bdf8" stroke-width="2" stroke-linecap="round" opacity="0.9">
-    <!-- Top-Left -->
-    <path d="M 18 38 L 18 18 L 38 18" />
-    <!-- Top-Right -->
-    <path d="M 1162 18 L 1182 18 L 1182 38" stroke="#818cf8" />
-    <!-- Bottom-Left -->
-    <path d="M 18 342 L 18 362 L 38 362" stroke="#818cf8" />
-    <!-- Bottom-Right -->
-    <path d="M 1162 362 L 1182 362 L 1182 342" />
+  <!-- 4 Prism Corner Brackets Snapping Outward -->
+  <g stroke-width="2.4" stroke-linecap="round">
+    <g class="bracket-tl"><path d="M 18 40 L 18 18 L 40 18" stroke="#38bdf8" /></g>
+    <g class="bracket-tr"><path d="M 1160 18 L 1182 18 L 1182 40" stroke="#e879f9" /></g>
+    <g class="bracket-bl"><path d="M 18 350 L 18 372 L 40 372" stroke="#fb923c" /></g>
+    <g class="bracket-br"><path d="M 1160 372 L 1182 372 L 1182 350" stroke="#34d399" /></g>
   </g>
 
   <!-- ==================== LEFT EDITORIAL IDENTITY ==================== -->
-  <g transform="translate(56, 0)">
-    <!-- Top Status Pill -->
-    <rect x="0" y="38" width="448" height="28" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
-    <circle cx="18" cy="52" r="4" fill="#38bdf8" filter="url(#softGlow)" />
-    <circle cx="18" cy="52" r="4" fill="none" stroke="#38bdf8" stroke-width="1.5">
-      <animate attributeName="r" values="4;10" dur="2s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="0.9;0" dur="2s" repeatCount="indefinite" />
-    </circle>
-    <text x="34" y="56" fill="#94a3b8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="11.5" font-weight="600" letter-spacing="0.8">
-      SYSTEM.ONLINE  //  FPTU QUY NHON (K22)  //  AI &amp; ROBOTICS
-    </text>
-
-    <!-- Hero Name + Handle Pill -->
-    <text x="0" y="124" fill="#f8fafc" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-0.5">
-      LÊ ĐỨC SƠN
-    </text>
-
-    <g transform="translate(332, 88)">
-      <rect x="0" y="0" width="114" height="36" rx="10" fill="#0f172a" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.75" />
-      <text x="57" y="23" text-anchor="middle" fill="#38bdf8" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="700">
-        @notemc
+  <g transform="translate(52, 0)">
+    <!-- Status Telemetry Pill -->
+    <g class="pop-status">
+      <rect x="0" y="34" width="462" height="28" rx="14" fill="#0f172a" stroke="#312e81" stroke-width="1.1" />
+      <circle cx="18" cy="48" r="4" fill="#34d399" filter="url(#neonGlow)" />
+      <circle cx="18" cy="48" r="4" fill="none" stroke="#34d399" stroke-width="1.6">
+        <animate attributeName="r" values="4;11" dur="1.9s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0.95;0" dur="1.9s" repeatCount="indefinite" />
+      </circle>
+      <text x="34" y="52" fill="#cbd5e1" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="11.2" font-weight="600" letter-spacing="0.7">
+        SYSTEM.ONLINE  //  FPTU QUY NHON (K22)  //  AI &amp; ROBOTICS
       </text>
     </g>
 
-    <!-- Domain Headline -->
-    <text x="0" y="168" fill="url(#accentTextGrad)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" letter-spacing="1.6">
-      ROBOTICS  •  GENERATIVE AI  •  TRUSTWORTHY MEDICAL AI
-    </text>
-
-    <!-- Engineering Tagline -->
-    <text x="0" y="206" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="400">
-      Architecting 3D spatial perception, multimodal generative agents, and
-    </text>
-    <text x="0" y="230" fill="#94a3b8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="400">
-      uncertainty-calibrated AI systems from research modeling to edge hardware.
-    </text>
-
-    <!-- Bottom Telemetry Capsules -->
-    <g transform="translate(0, 268)" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="11.5">
-      <!-- Capsule 1: STACK -->
-      <rect x="0" y="0" width="234" height="34" rx="8" fill="#111827" stroke="#1e293b" stroke-width="1" />
-      <text x="14" y="21" fill="#cbd5e1">
-        <tspan fill="#38bdf8" font-weight="700">STACK //</tspan> Python • C++ • PyTorch
-      </text>
-
-      <!-- Capsule 2: EDGE -->
-      <rect x="246" y="0" width="222" height="34" rx="8" fill="#111827" stroke="#1e293b" stroke-width="1" />
-      <text x="260" y="21" fill="#cbd5e1">
-        <tspan fill="#818cf8" font-weight="700">EDGE //</tspan> ROS • OpenCV • Linux
-      </text>
-
-      <!-- Capsule 3: MAIL -->
-      <rect x="480" y="0" width="218" height="34" rx="8" fill="#111827" stroke="#1e293b" stroke-width="1" />
-      <text x="494" y="21" fill="#cbd5e1">
-        <tspan fill="#38bdf8" font-weight="700">ID //</tspan> sonldqe220036@fpt
+    <!-- Hero Name -->
+    <g class="pop-name">
+      <text x="0" y="122" fill="url(#nameGrad)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="50" font-weight="800" letter-spacing="-0.5">
+        LÊ ĐỨC SƠN
       </text>
     </g>
 
-    <!-- Bottom Coordinate Ruler -->
-    <g transform="translate(0, 342)" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="10.5" fill="#64748b" letter-spacing="0.8">
-      <line x1="0" y1="-12" x2="660" y2="-12" stroke="#1e293b" stroke-width="1" />
-      <line x1="0" y1="-15" x2="0" y2="-9" stroke="#38bdf8" stroke-width="1.2" />
-      <line x1="220" y1="-15" x2="220" y2="-9" stroke="#334155" stroke-width="1" />
-      <line x1="440" y1="-15" x2="440" y2="-9" stroke="#334155" stroke-width="1" />
-      <line x1="660" y1="-15" x2="660" y2="-9" stroke="#818cf8" stroke-width="1.2" />
-      <text x="0" y="4">00.01 // SIM-TO-REAL  •  CONFORMAL-UQ  •  MULTIMODAL-AGENTS  •  COMPETITIVE-ALGO</text>
+    <!-- Handle Pill (Outer positioning + Inner CSS spring) -->
+    <g transform="translate(332, 85)">
+      <g class="pop-handle">
+        <rect x="0" y="0" width="116" height="36" rx="10" fill="#13162b" stroke="url(#handleBorder)" stroke-width="1.5" />
+        <text x="58" y="23" text-anchor="middle" fill="#7dd3fc" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="16" font-weight="700">
+          @notemc
+        </text>
+      </g>
+    </g>
+
+    <!-- 4-Domain Rainbow Prism Headline -->
+    <g class="pop-headline">
+      <text x="0" y="167" fill="url(#headlinePrism)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="15.8" font-weight="800" letter-spacing="1.2">
+        MACHINE LEARNING  •  GENERATIVE AI  •  ROBOTICS  •  SKIN AI
+      </text>
+    </g>
+
+    <!-- Engineering Mission Copy -->
+    <g class="pop-bio">
+      <text x="0" y="206" fill="#e2e8f0" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.8" font-weight="400">
+        Building machine learning &amp; generative AI agents, 3D robotic perception,
+      </text>
+      <text x="0" y="230" fill="#94a3b8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.8" font-weight="400">
+        and trustworthy skin-lesion &amp; biomedical diagnostic systems.
+      </text>
+    </g>
+
+    <!-- 3 Color-Coded Telemetry Capsules Popping Sequentially -->
+    <g transform="translate(0, 266)" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="11.2">
+      <!-- Capsule 1: ML & GenAI -->
+      <g transform="translate(0, 0)">
+        <g class="pop-cap-1">
+          <rect x="0" y="0" width="226" height="34" rx="8" fill="#131528" stroke="#fb923c" stroke-width="1.1" stroke-opacity="0.65" />
+          <circle cx="14" cy="17" r="3" fill="#fb923c" />
+          <text x="24" y="21" fill="#e2e8f0">
+            <tspan fill="#fb923c" font-weight="700">ML/AI</tspan> PyTorch • Sklearn
+          </text>
+        </g>
+      </g>
+
+      <!-- Capsule 2: Robotics -->
+      <g transform="translate(236, 0)">
+        <g class="pop-cap-2">
+          <rect x="0" y="0" width="214" height="34" rx="8" fill="#111827" stroke="#38bdf8" stroke-width="1.1" stroke-opacity="0.65" />
+          <circle cx="14" cy="17" r="3" fill="#38bdf8" />
+          <text x="24" y="21" fill="#e2e8f0">
+            <tspan fill="#38bdf8" font-weight="700">ROBOT</tspan> 3D-BEV • ROS • CV
+          </text>
+        </g>
+      </g>
+
+      <!-- Capsule 3: Skin AI -->
+      <g transform="translate(460, 0)">
+        <g class="pop-cap-3">
+          <rect x="0" y="0" width="228" height="34" rx="8" fill="#0f1d22" stroke="#34d399" stroke-width="1.1" stroke-opacity="0.65" />
+          <circle cx="14" cy="17" r="3" fill="#34d399" />
+          <text x="24" y="21" fill="#e2e8f0">
+            <tspan fill="#34d399" font-weight="700">SKIN</tspan> Dermoscopy • UQ
+          </text>
+        </g>
+      </g>
+    </g>
+
+    <!-- Bottom Prism Telemetry Ruler -->
+    <g transform="translate(0, 348)">
+      <g class="pop-ruler" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="10.5" fill="#94a3b8" letter-spacing="0.6">
+        <line x1="0" y1="-12" x2="688" y2="-12" stroke="#1e293b" stroke-width="1.2" />
+        <line x1="0" y1="-15" x2="0" y2="-9" stroke="#fb923c" stroke-width="2" />
+        <line x1="172" y1="-15" x2="172" y2="-9" stroke="#e879f9" stroke-width="2" />
+        <line x1="344" y1="-15" x2="344" y2="-9" stroke="#38bdf8" stroke-width="2" />
+        <line x1="516" y1="-15" x2="516" y2="-9" stroke="#34d399" stroke-width="2" />
+        <line x1="688" y1="-15" x2="688" y2="-9" stroke="#a855f7" stroke-width="2" />
+        <text x="0" y="5">
+          <tspan fill="#fb923c">01.ML</tspan>  •  <tspan fill="#e879f9">02.GEN-AI</tspan>  •  <tspan fill="#38bdf8">03.ROBOTICS</tspan>  •  <tspan fill="#34d399">04.SKIN-AI</tspan>  //  sonldqe220036@fpt.edu.vn
+        </text>
+      </g>
     </g>
   </g>
 
-  <!-- ==================== RIGHT ANIMATED 3D SPATIAL LIDAR & NEURAL CORE ==================== -->
+  <!-- ==================== RIGHT HOLOGRAPHIC PRISM BLOOM CORE ==================== -->
   <g>
     <!-- Crosshair Axes -->
-    <line x1="805" y1="190" x2="1125" y2="190" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 5" />
-    <line x1="965" y1="30" x2="965" y2="350" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 5" />
+    <line x1="800" y1="195" x2="1130" y2="195" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 5" />
+    <line x1="965" y1="32" x2="965" y2="358" stroke="#1e293b" stroke-width="1" stroke-dasharray="3 5" />
 
-    <!-- Outer Calibrated LiDAR Ring (Counter-Clockwise) -->
-    <g>
-      <circle cx="965" cy="190" r="134" stroke="#1e293b" stroke-width="1" />
-      <circle cx="965" cy="190" r="128" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="10 14 2 14" stroke-opacity="0.55" />
-      <circle cx="965" cy="190" r="118" stroke="#818cf8" stroke-width="1" stroke-dasharray="2 10" stroke-opacity="0.45" />
-      <animateTransform attributeName="transform" type="rotate" from="360 965 190" to="0 965 190" dur="40s" repeatCount="indefinite" />
+    <!-- Radial Light Flare Burst Rays on Entry -->
+    <g transform="translate(965, 195)">
+      <g class="burst-rays" stroke-width="2" stroke-linecap="round">
+        <line x1="0" y1="-28" x2="0" y2="-120" stroke="#38bdf8" />
+        <line x1="28" y1="0" x2="120" y2="0" stroke="#e879f9" />
+        <line x1="0" y1="28" x2="0" y2="120" stroke="#34d399" />
+        <line x1="-28" y1="0" x2="-120" y2="0" stroke="#fb923c" />
+        <line x1="20" y1="-20" x2="86" y2="-86" stroke="#a855f7" />
+        <line x1="20" y1="20" x2="86" y2="86" stroke="#38bdf8" />
+        <line x1="-20" y1="20" x2="-86" y2="86" stroke="#fb923c" />
+        <line x1="-20" y1="-20" x2="-86" y2="-86" stroke="#34d399" />
+      </g>
     </g>
 
-    <!-- Middle Segmented Orbital Ring (Clockwise) -->
-    <g>
-      <circle cx="965" cy="190" r="96" stroke="#38bdf8" stroke-width="1.4" stroke-dasharray="42 22 14 22" stroke-opacity="0.7" />
-      <circle cx="965" cy="190" r="96" stroke="#818cf8" stroke-width="3" stroke-dasharray="4 146" stroke-linecap="round" />
-      <animateTransform attributeName="transform" type="rotate" from="0 965 190" to="360 965 190" dur="24s" repeatCount="indefinite" />
+    <!-- Whole Holographic Core Blooming Outward -->
+    <g class="core-bloom">
+      <!-- Outer Counter-Rotating Prism LiDAR Ring -->
+      <g>
+        <circle cx="965" cy="195" r="132" stroke="#1e293b" stroke-width="1" />
+        <circle cx="965" cy="195" r="126" stroke="url(#prismFrame)" stroke-width="2.2" stroke-dasharray="16 14 4 14" stroke-opacity="0.8" />
+        <circle cx="965" cy="195" r="115" stroke="#e879f9" stroke-width="1.2" stroke-dasharray="2 10" stroke-opacity="0.55" />
+        <animateTransform attributeName="transform" type="rotate" from="360 965 195" to="0 965 195" dur="36s" repeatCount="indefinite" />
+      </g>
+
+      <!-- Middle Clockwise Orbital Ring + Glowing Energy Comets -->
+      <g>
+        <circle cx="965" cy="195" r="95" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="46 24 14 24" stroke-opacity="0.8" />
+        <circle cx="965" cy="100" r="5" fill="#fb923c" filter="url(#neonGlow)" />
+        <circle cx="1060" cy="195" r="4.5" fill="#e879f9" filter="url(#neonGlow)" />
+        <circle cx="965" cy="290" r="5" fill="#34d399" filter="url(#neonGlow)" />
+        <circle cx="870" cy="195" r="4.5" fill="#38bdf8" filter="url(#neonGlow)" />
+        <animateTransform attributeName="transform" type="rotate" from="0 965 195" to="360 965 195" dur="18s" repeatCount="indefinite" />
+      </g>
+
+      <!-- Rotating Aurora Radar Sweep Sector -->
+      <g>
+        <path d="M 965 195 L 965 69 A 126 126 0 0 1 1074 132 Z" fill="url(#radarPrism)" />
+        <line x1="965" y1="195" x2="965" y2="69" stroke="#38bdf8" stroke-width="1.8" stroke-opacity="0.95" />
+        <animateTransform attributeName="transform" type="rotate" from="0 965 195" to="360 965 195" dur="5.2s" repeatCount="indefinite" />
+      </g>
+
+      <!-- Inner Prismatic Neural & Spatial Hexagon -->
+      <g stroke-linecap="round">
+        <polygon points="965,131 1020,163 1020,227 965,259 910,227 910,163" fill="#0f172a" fill-opacity="0.55" stroke="url(#prismFrame)" stroke-width="1.5" />
+        <line x1="965" y1="131" x2="965" y2="259" stroke="#e879f9" stroke-width="1.1" stroke-opacity="0.55" />
+        <line x1="1020" y1="163" x2="910" y2="227" stroke="#38bdf8" stroke-width="1.1" stroke-opacity="0.55" />
+        <line x1="1020" y1="227" x2="910" y2="163" stroke="#34d399" stroke-width="1.1" stroke-opacity="0.55" />
+        <polygon points="965,153 1001,216 929,216" fill="none" stroke="#fb923c" stroke-width="1.3" stroke-opacity="0.75" />
+
+        <!-- 6 Color-Coded Neural Nodes -->
+        <circle cx="965" cy="131" r="4.5" fill="#fb923c" filter="url(#neonGlow)" />
+        <circle cx="1020" cy="163" r="4.5" fill="#e879f9" filter="url(#neonGlow)" />
+        <circle cx="1020" cy="227" r="4.5" fill="#38bdf8" filter="url(#neonGlow)" />
+        <circle cx="965" cy="259" r="4.5" fill="#34d399" filter="url(#neonGlow)" />
+        <circle cx="910" cy="227" r="4.5" fill="#818cf8" filter="url(#neonGlow)" />
+        <circle cx="910" cy="163" r="4.5" fill="#38bdf8" filter="url(#neonGlow)" />
+      </g>
+
+      <!-- Pulsing Central Holographic Core -->
+      <circle cx="965" cy="195" r="22" fill="#e879f9" fill-opacity="0.16" stroke="url(#prismFrame)" stroke-width="1.5">
+        <animate attributeName="r" values="20;29;20" dur="2.8s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0.95;0.3;0.95" dur="2.8s" repeatCount="indefinite" />
+      </circle>
+      <circle cx="965" cy="195" r="11" fill="#090d16" stroke="#38bdf8" stroke-width="2.2" filter="url(#neonGlow)" />
+      <circle cx="965" cy="195" r="4.5" fill="#ffffff" />
     </g>
 
-    <!-- Rotating Radar Sweep Wedge -->
-    <g>
-      <path d="M 965 190 L 965 62 A 128 128 0 0 1 1076 126 Z" fill="url(#radarGrad)" />
-      <line x1="965" y1="190" x2="965" y2="62" stroke="#38bdf8" stroke-width="1.5" stroke-opacity="0.85" />
-      <animateTransform attributeName="transform" type="rotate" from="0 965 190" to="360 965 190" dur="6s" repeatCount="indefinite" />
-    </g>
+    <!-- 4 Color-Coded Floating Callouts Springing Outward -->
+    <g font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="10.2" font-weight="700">
+      <g transform="translate(772, 36)">
+        <g class="tag-tl">
+          <rect x="0" y="0" width="136" height="24" rx="6" fill="#131528" stroke="#fb923c" stroke-width="1" stroke-opacity="0.7" />
+          <text x="68" y="15.5" text-anchor="middle" fill="#fb923c">ML // DEEP LEARNING</text>
+        </g>
+      </g>
 
-    <!-- Inner Hexagonal Neural Constellation -->
-    <g stroke-linecap="round">
-      <!-- Outer Hexagon Wireframe -->
-      <polygon points="965,126 1020,158 1020,222 965,254 910,222 910,158" fill="#0f172a" fill-opacity="0.45" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.65" />
-      <!-- Inner Cross Synaptic Connections -->
-      <line x1="965" y1="126" x2="965" y2="254" stroke="#818cf8" stroke-width="1" stroke-opacity="0.5" />
-      <line x1="1020" y1="158" x2="910" y2="222" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.5" />
-      <line x1="1020" y1="222" x2="910" y2="158" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.5" />
-      <!-- Secondary Inner Triangle -->
-      <polygon points="965,148 1001,211 929,211" fill="none" stroke="#818cf8" stroke-width="1.2" stroke-opacity="0.7" />
+      <g transform="translate(1024, 36)">
+        <g class="tag-tr">
+          <rect x="0" y="0" width="142" height="24" rx="6" fill="#18122b" stroke="#e879f9" stroke-width="1" stroke-opacity="0.7" />
+          <text x="71" y="15.5" text-anchor="middle" fill="#f0abfc">GEN-AI // MULTIMODAL</text>
+        </g>
+      </g>
 
-      <!-- 6 Constellation Nodes -->
-      <circle cx="965" cy="126" r="4" fill="#38bdf8" filter="url(#softGlow)" />
-      <circle cx="1020" cy="158" r="3.5" fill="#818cf8" />
-      <circle cx="1020" cy="222" r="4" fill="#38bdf8" filter="url(#softGlow)" />
-      <circle cx="965" cy="254" r="3.5" fill="#818cf8" />
-      <circle cx="910" cy="222" r="4" fill="#38bdf8" filter="url(#softGlow)" />
-      <circle cx="910" cy="158" r="3.5" fill="#818cf8" />
-    </g>
+      <g transform="translate(772, 330)">
+        <g class="tag-bl">
+          <rect x="0" y="0" width="136" height="24" rx="6" fill="#0e1a2b" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.7" />
+          <text x="68" y="15.5" text-anchor="middle" fill="#38bdf8">ROBOTICS // 3D-BEV</text>
+        </g>
+      </g>
 
-    <!-- Pulsing Neural Core -->
-    <circle cx="965" cy="190" r="22" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-width="1.2">
-      <animate attributeName="r" values="20;27;20" dur="3.2s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="0.9;0.35;0.9" dur="3.2s" repeatCount="indefinite" />
-    </circle>
-    <circle cx="965" cy="190" r="10" fill="#0f172a" stroke="#38bdf8" stroke-width="2" filter="url(#softGlow)" />
-    <circle cx="965" cy="190" r="4" fill="#f8fafc" />
-
-    <!-- 4 Crisp HUD Corner Callout Labels -->
-    <g font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Consolas, Menlo, monospace" font-size="10.5" font-weight="600">
-      <!-- Top-Left Callout -->
-      <rect x="772" y="42" width="112" height="22" rx="5" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
-      <text x="828" y="56.5" text-anchor="middle" fill="#38bdf8">3D-BEV // SLAM</text>
-
-      <!-- Top-Right Callout -->
-      <rect x="1046" y="42" width="112" height="22" rx="5" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
-      <text x="1102" y="56.5" text-anchor="middle" fill="#a5b4fc">GEN-AI // LLM</text>
-
-      <!-- Bottom-Left Callout -->
-      <rect x="772" y="316" width="118" height="22" rx="5" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
-      <text x="831" y="330.5" text-anchor="middle" fill="#a5b4fc">UQ // CONFORMAL</text>
-
-      <!-- Bottom-Right Callout -->
-      <rect x="1040" y="316" width="118" height="22" rx="5" fill="#0f172a" stroke="#1e293b" stroke-width="1" />
-      <text x="1099" y="330.5" text-anchor="middle" fill="#38bdf8">EDGE // RPI-ROS</text>
+      <g transform="translate(1024, 330)">
+        <g class="tag-br">
+          <rect x="0" y="0" width="142" height="24" rx="6" fill="#0d1f21" stroke="#34d399" stroke-width="1" stroke-opacity="0.7" />
+          <text x="71" y="15.5" text-anchor="middle" fill="#34d399">SKIN AI // DERMA-ACT</text>
+        </g>
+      </g>
     </g>
   </g>
 </svg>
